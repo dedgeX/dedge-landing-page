@@ -213,7 +213,7 @@ test("agent index and Markdown pages are served without JavaScript", async ({
   const urls = [
     ...text.matchAll(/\]\((https:\/\/dedge\.pro\/[^)]*index\.md)\)/g),
   ].map((match) => new URL(match[1]).pathname);
-  expect(new Set(urls).size).toBe(25);
+  expect(new Set(urls).size).toBe(26);
   for (const url of urls) {
     const response = await request.get(url);
     expect(response.status(), url).toBe(200);

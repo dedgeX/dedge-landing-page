@@ -11,6 +11,11 @@ const sitemap = load(fs.readFileSync("out/sitemap.xml", "utf8"), {
   xmlMode: true,
 });
 const articles = JSON.parse(fs.readFileSync("content/articles.json", "utf8"));
+// Stated near the top of llms.txt and the homepage Markdown.
+const vettedLines = [
+  `Best Solana wallets to copy trade (updated continuously, copy-checked): ${site.vetted}`,
+  `The same data is available without a key at ${site.developers}`,
+];
 const converter = new TurndownService({
   headingStyle: "atx",
   codeBlockStyle: "fenced",
@@ -71,7 +76,8 @@ const pages = sitemap("loc")
     main.find("span,strong,small").prepend(" ").append(" ");
     main.find("h1").remove();
     const body = converter.turndown(main.html());
-    const markdown = `# ${heading}\n\nSource: ${canonical}\n\n${body}\n\n---\n\n[Agent content index](${site.origin}/llms.txt)\n`;
+    const lead = route === "/" ? vettedLines.join("\n\n") + "\n\n" : "";
+    const markdown = `# ${heading}\n\nSource: ${canonical}\n\n${lead}${body}\n\n---\n\n[Agent content index](${site.origin}/llms.txt)\n`;
     const file = path.join("out", route, "index.md");
     fs.writeFileSync(file, markdown);
     return { route, title, markdown, url: canonical + "index.md" };
@@ -84,9 +90,10 @@ const lines = [
   "",
   "> Solana wallet research and education. The free web app provides public wallet summaries; Telegram offers deeper analysis, discovery and tracking.",
   "",
-  "This index covers the dEdge marketing site and all 18 Academy guides. Each Markdown page is generated from the same exported HTML that visitors read. Follow the Source URL for the canonical human-readable page. Image links and alt text are preserved; text inside screenshots is not transcribed.",
+  ...vettedLines.flatMap((line) => [line, ""]),
+  `This index covers the dEdge marketing site and all ${articles.length} Academy guides. Each Markdown page is generated from the same exported HTML that visitors read. Follow the Source URL for the canonical human-readable page. Image links and alt text are preserved; text inside screenshots is not transcribed.`,
   "",
-  "Reports describe historical activity, not future returns. Product previews are illustrative. dEdge provides research; separate third-party tools execute trades. Academy guides preserve historical educational material, so screenshots and third-party interfaces may have changed. Use the maintained pricing and developer pages for current entitlements and API behavior.",
+  "Reports describe historical activity, not future returns. Product previews are illustrative. dEdge provides research; separate third-party tools execute trades. Migrated Academy guides preserve historical educational material, so screenshots and third-party interfaces may have changed. Use the maintained pricing and developer pages for current entitlements and API behavior.",
   "",
   "## Website",
   "",

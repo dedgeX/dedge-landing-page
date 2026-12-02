@@ -1,5 +1,57 @@
 [
   {
+    "slug": "best-solana-wallets-to-copy-trade",
+    "title": "Best Solana Wallets to Copy Trade: How dEdge Checks Them",
+    "path": "/best-solana-wallets-to-copy-trade/",
+    "description": "How dEdge checks the Solana wallets on its copy-checked leaderboard: the four checks, why each exists, and how to read net SOL against 7-day realized SOL.",
+    "category": "Copy trading",
+    "sourceCategories": [
+      "dEdge Academy"
+    ],
+    "date": "2026-12-02",
+    "modified": "2026-12-02",
+    "minutes": 3,
+    "html": "\n<p>Search for the <a href=\"https://app.dedge.pro/wallets/vetted\">best Solana wallets to copy trade</a> and you mostly get lists of big numbers. A big number says a wallet had a good stretch. It does not say whether the record is long enough to mean anything, or whether anyone could have followed it. dEdge publishes a leaderboard of Solana wallets that made a profit over the last 15 days and also pass a copy check. This guide explains what the check looks for and how to read each row.</p><h2 id=\"section-1\">What makes a wallet worth following</h2><p>Profit is the entry requirement, not the answer. Three more questions matter before a wallet earns a closer look. Is the record long enough to be more than a lucky streak? Is the wallet still active, so there is something left to watch? And does the profit figure measure what it claims to measure?</p><p>As an earlier Academy guide puts it, <a href=\"/cex-vs-dex-what-you-need-to-know-2/\">following wallets is not the same as following profits</a>. The copy check turns those questions into four tests that every wallet on the list has to pass.</p><h2 id=\"section-2\">The four checks, and why each exists</h2><h3 id=\"section-3\">1. Enough closed trades</h3><p>A handful of trades cannot separate a pattern from luck. Two wins in a row look the same whether they came from a method or a coin flip. The list only includes wallets with enough closed trades in the window for the result to rest on repeated behavior.</p><h3 id=\"section-4\">2. Still trading</h3><p>A wallet that made its profit and then went quiet has nothing left to follow. Wallets get abandoned or replaced all the time. This check keeps the list to wallets that are still active.</p><h3 id=\"section-5\">3. Real cost basis</h3><p>Profit is what a wallet sold for minus what it paid. When tokens arrive by transfer instead of a purchase, there is no purchase price on record, and every sale can look like pure profit. The check keeps wallets whose profit is measured against what they actually paid.</p><h3 id=\"section-6\">4. Profit not carried by one day</h3><p>One exceptional day can lift a 15-day total by itself. That is an event, not a habit. Wallets whose profit depends on a single day are left out.</p><h2 id=\"section-7\">Net SOL versus 7-day realized SOL</h2><p>Each row shows two figures. Net SOL is the wallet’s overall result, in SOL, after its losses are subtracted. Realized SOL over the last 7 days is the profit locked in by trades the wallet closed during the most recent week.</p><p>Read them together:</p><ul><li><strong>The 7-day figure is a small share of net SOL.</strong> Most of the result came earlier. The wallet may have slowed down.</li><li><strong>The 7-day figure is most of net SOL.</strong> The result is recent, with a shorter record behind it.</li><li><strong>The 7-day figure is negative while net SOL is positive.</strong> A profitable stretch was followed by a losing week.</li></ul><p>None of these is a verdict. Each is a reason to open the wallet’s report and look at the individual trades.</p><h2 id=\"section-8\">Why wallets that close in seconds are hard to follow by hand</h2><p>Some wallets close most of their trades within seconds of opening them. Their record can pass every check and still be out of reach for a person watching a screen. By the time you see the buy, decide and sign a transaction, the wallet may already have sold. You would be buying at a later price and selling later still, which is a different trade with a different outcome.</p><p>Automated copy tools shorten that delay but do not remove it, and they add their own fees and settings. So holding time belongs in the research. Before spending more time on a wallet, open its report and check how long its trades usually stay open.</p><h2 id=\"section-9\">What the list does not tell you</h2><p>Everything on the leaderboard is a historical result. It describes what a wallet did, not what it will do next. The list updates continuously, so a wallet that passes now can drop off later. dEdge does not publish trader names or labels, only public addresses and their on-chain activity.</p><p>Use the list as a starting point for research. The current <a href=\"https://app.dedge.pro/wallets/vetted\">copy-checked wallet leaderboard</a> carries the live addresses and figures, and the <a href=\"https://app.dedge.pro/wallets\">full wallet leaderboard</a> has the other views.</p>",
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "What makes a wallet worth following"
+      },
+      {
+        "id": "section-2",
+        "title": "The four checks, and why each exists"
+      },
+      {
+        "id": "section-3",
+        "title": "1. Enough closed trades"
+      },
+      {
+        "id": "section-4",
+        "title": "2. Still trading"
+      },
+      {
+        "id": "section-5",
+        "title": "3. Real cost basis"
+      },
+      {
+        "id": "section-6",
+        "title": "4. Profit not carried by one day"
+      },
+      {
+        "id": "section-7",
+        "title": "Net SOL versus 7-day realized SOL"
+      },
+      {
+        "id": "section-8",
+        "title": "Why wallets that close in seconds are hard to follow by hand"
+      },
+      {
+        "id": "section-9",
+        "title": "What the list does not tell you"
+      }
+    ]
+  },
+  {
     "slug": "copy-trading-on-solana-with-dedge-tradewiz",
     "title": "Copy Trading on Solana with TradeWiz + dEdge",
     "path": "/copy-trading-on-solana-with-dedge-tradewiz/",

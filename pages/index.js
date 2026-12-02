@@ -131,6 +131,25 @@ export default function Home() {
           not future performance.
         </p>
       </section>
+      <section className="section shell" id="copy-checked">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">COPY-CHECKED WALLETS</p>
+            <h2>Best Solana wallets to copy trade, checked</h2>
+          </div>
+          <p>Historical results, updated continuously.</p>
+        </div>
+        <p className="section-copy max-w-2xl">
+          dEdge publishes a leaderboard of Solana wallets that made a profit
+          over the last 15 days and pass a copy check: enough closed trades,
+          still trading, a real cost basis, and profit that is not carried by
+          one day. Each row shows net SOL and the SOL the wallet realized over
+          the last 7 days. These are past results, not a forecast.
+        </p>
+        <a href={site.vetted} className="text-link">
+          Best Solana wallets to copy trade ↗
+        </a>
+      </section>
       <section className="section discovery">
         <div className="shell">
           <div className="section-heading">
@@ -265,7 +284,7 @@ export default function Home() {
             Explore all guides ↗
           </a>
         </div>
-        <GuideCards articles={[articles[2], articles[9], articles[15]]} />
+        <GuideCards articles={[articles[3], articles[10], articles[16]]} />
       </section>
       <section className="section shell faq" id="faq">
         <div>

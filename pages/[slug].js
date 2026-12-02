@@ -28,12 +28,21 @@ export default function Article({ article, related }) {
           ))}
         </aside>
         <article className="article-body">
-          <div className="article-note">
-            This guide preserves the original educational material. Screenshots
-            and third-party interfaces may have changed. dEdge provides
-            research; third-party tools execute trades. For current dEdge limits
-            and subscriptions, see <a href={site.pricing}>current plans</a>.
-          </div>
+          {article.source ? (
+            <div className="article-note">
+              This guide preserves the original educational material.
+              Screenshots and third-party interfaces may have changed. dEdge
+              provides research; third-party tools execute trades. For current
+              dEdge limits and subscriptions, see{" "}
+              <a href={site.pricing}>current plans</a>.
+            </div>
+          ) : (
+            <div className="article-note">
+              Leaderboard results are historical and do not predict future
+              returns. dEdge provides research; third-party tools execute
+              trades.
+            </div>
+          )}
           <div dangerouslySetInnerHTML={{ __html: article.html }} />
           <div className="article-cta">
             <h3>Put the context to work.</h3>

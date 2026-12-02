@@ -16,13 +16,13 @@ npm start
 - `pages/index.js`: homepage and product previews (explicitly illustrative).
 - `lib/site.js`: maintained destinations, navigation and event helper.
 - `styles/globals.css`: shared responsive design tokens; fonts are bundled locally.
-- `content/articles.json`: 18 WordPress articles with original paths, metadata, sanitized body HTML and table of contents.
+- `content/articles.json`: 18 WordPress articles and posts written since with original paths, metadata, sanitized body HTML and table of contents.
 - `pages/[slug].js`: shared static article template; `/dedge/academy/` and `/blog/` share the categorized index.
 - `public/images/academy/`: local article images. `content/assets.json` records source provenance.
 - `scripts/migrate.py`: offline importer for the WordPress REST posts inventory (`?_embed&per_page=100`); requires Python BeautifulSoup. Follow with `scripts/editorial.py` and `scripts/download-assets.py`. Review any regenerated content before committing. Normal builds do not run migration.
 - `content/editorial-changes.json`: targeted wording corrections. Original slugs are retained even when their titles differ.
 - `scripts/metadata.mjs`: deterministic sitemap and robots generation before build.
-- `scripts/agent-content.mjs`: generates `/llms.txt`, `/llms-full.txt` and Markdown versions of all 25 public pages from exported HTML. See [agent content](docs/AGENT-CONTENT.md).
+- `scripts/agent-content.mjs`: generates `/llms.txt`, `/llms-full.txt` and Markdown versions of all 26 public pages from exported HTML. See [agent content](docs/AGENT-CONTENT.md).
 - `scripts/check-export.mjs`: route, link, image, anchor, canonical and structured-data crawl.
 - `tests/site.spec.js`: browser acceptance checks and 375/768/1440px screenshots.
 

@@ -175,6 +175,7 @@ export default function Layout({
         <div className="footer-links">
           <a href={site.academy}>Academy</a>
           <a href="/blog/">Blog</a>
+          <a href={site.vetted}>Best Solana wallets to copy trade</a>
           <a href={site.developers}>Developers</a>
           <a href={site.pricing}>Pricing</a>
           <a href={site.contact}>Contact</a>

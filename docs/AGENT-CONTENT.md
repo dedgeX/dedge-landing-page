@@ -2,10 +2,10 @@
 
 Every production build generates these files directly from the exported HTML:
 
-- `/llms.txt`: concise categorized index covering all 25 public pages, the app, developer documentation, OpenAPI, MCP setup, pricing and contact destinations.
+- `/llms.txt`: concise categorized index covering all 26 public pages, the app, developer documentation, OpenAPI, MCP setup, pricing and contact destinations.
 - `/index.md`: homepage in Markdown.
 - `/<existing-route>/index.md`: Markdown for each guide, index and legacy page; original HTML routes stay unchanged.
-- `/llms-full.txt`: all 25 Markdown pages in one document (roughly 190 KB).
+- `/llms-full.txt`: all 26 Markdown pages in one document (roughly 190 KB).
 
 `npm run build` runs `scripts/agent-content.mjs` after Next.js exports the site. Files are written to `out/` and included automatically in the Pages artifact. They are generated build outputs, not manually maintained copies in `public/`. Use `npm start` to preview them; `next dev` alone does not generate these export-only files.
 
