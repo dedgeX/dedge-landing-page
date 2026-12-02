@@ -26,7 +26,7 @@ export default function Report() {
         <div>
           <span>Net SOL</span>
           <strong className="green">+12.84</strong>
-          <small>Realized trading result</small>
+          <small>SOL out minus SOL in, 15 days</small>
         </div>
       </div>
       <div className="chart-title">
